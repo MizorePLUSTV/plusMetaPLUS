@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Audio Pausa</title>
+</head>
+<body style="margin:0;background:transparent;">
+  <video id="bgMusic" src="sarasaraita.mp4" autoplay loop playsinline></video>
+  <script>
+    const v = document.getElementById('bgMusic');
+    v.volume = 0.8;
+    v.play().catch(() => {});
+  </script>
+</body>
+</html>
